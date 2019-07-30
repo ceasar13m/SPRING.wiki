@@ -11,9 +11,7 @@ Repository repository = new InMemorryRepositoryImpl();.
 **TeacherServlet() ----->  InMemorryRepositoryImpl().**
 
 Но мы применили паттерн IoC и схема стала следующей:
-**---------------------------------------------**
 **[   TeacherServlet() ----->  Repository()    ] <-------  InMemorryRepositoryImpl()**
-**---------------------------------------------**
 
 Теперь стрелка зависимости повернулась в противоположную сторону.
 
