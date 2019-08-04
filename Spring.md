@@ -35,6 +35,8 @@ Repository repository = new InMemorryRepositoryImpl();.
 
 ### !!! Для бинов со scope "prototype" destroy-method не вызывается
 
+* Factory-method запускается для получения нового объекта класса.
+
 
 # 5. Компоненты (Component), отличие от Beans
 # 6. Понятие контекста
